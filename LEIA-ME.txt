@@ -1,0 +1,31 @@
+# Leite Materno — Cuidar é Amar (protótipo v1)
+
+## Arquivos
+- `index.html`: telas do aplicativo.
+- `styles.css`: visual adaptável para celular e computador.
+- `app.js`: aulas, animações, narração, quiz e diário local.
+- `sw.js`: cache offline.
+- `manifest.webmanifest` e `icon.svg`: instalação como PWA.
+
+## Como testar
+1. Descompacte a pasta.
+2. Publique os arquivos em uma hospedagem estática com HTTPS (por exemplo, GitHub Pages ou servidor institucional).
+3. Abra o endereço uma vez com internet. O Service Worker salva os arquivos principais.
+4. No Android/Chrome, use “Instalar aplicativo” ou “Adicionar à tela inicial”.
+5. Depois do primeiro carregamento, teste em modo avião.
+
+Abrir `index.html` diretamente pelo gerenciador de arquivos permite testar a interface, mas não ativa o modo offline nem a instalação. Para isso é necessário HTTPS ou localhost.
+
+## Limites desta versão
+- A demonstração é uma animação com emoji; ainda não há vídeos gravados incorporados.
+- A leitura em voz alta usa a voz do aparelho e pode depender de recursos instalados.
+- O diário fica apenas no armazenamento local do navegador; limpar os dados do navegador pode apagá-lo.
+- Os prazos de conservação e os procedimentos são conteúdos educativos iniciais. Antes de uso público, validar tudo com o Banco de Leite Humano de referência e atualizar contatos locais.
+- O app não avalia temperatura, contaminação, qualidade ou segurança de uma amostra.
+
+## Referências de conteúdo
+Ministério da Saúde — Como doar leite materno:
+https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/d/doacao-de-leite/como-doar
+
+Ministério da Saúde — Retirar, armazenar e oferecer leite materno:
+https://www.gov.br/saude/pt-br/assuntos/noticias/2022/dezembro/leite-materno-pode-ser-congelado-saiba-como-retirar-armazenar-e-oferecer/
